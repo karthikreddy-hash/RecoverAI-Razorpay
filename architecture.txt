@@ -1,0 +1,34 @@
+RecoverAI Architecture
+
+1. Input Layer
+   - CSV/synthetic failed payment batch
+   - Required fields: payment_id, customer_id, amount, failure_reason, attempts, days_since_failure
+
+2. Intelligence Layer
+   - Explainable risk score
+   - Failure diagnosis
+   - Policy-based action selection
+
+3. Agent Layer
+   - SMART_RETRY
+   - REMINDER
+   - UPDATE_PAYMENT_METHOD
+   - ESCALATE
+
+4. Guardrails
+   - Maximum attempt limit
+   - Stop after successful recovery
+   - Escalate after limit
+   - No real payment movement
+   - No card/OTP collection
+
+5. Outcome Layer
+   - Simulated recovery outcome
+   - Revenue recovered
+   - Recovery rate
+   - Audit trail in SQLite
+
+6. Optional LLM
+   - Generates polite recovery messages
+   - Must not claim success
+   - Must not request sensitive payment credentials
