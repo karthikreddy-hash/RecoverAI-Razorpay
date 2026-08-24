@@ -1,0 +1,21 @@
+payment_id,customer_id,amount,failure_reason,days_since_failure,attempts
+PAY001,CUST001,4999,Insufficient funds,2,0
+PAY002,CUST002,2999,Expired card,5,1
+PAY003,CUST003,7999,Network timeout,1,0
+PAY004,CUST004,1999,Bank decline,3,1
+PAY005,CUST005,9999,Insufficient funds,7,2
+PAY006,CUST006,3499,Network timeout,2,0
+PAY007,CUST007,5999,Expired card,4,1
+PAY008,CUST008,29999,Insufficient funds,6,0
+PAY009,CUST009,5999,Bank decline,8,1
+PAY010,CUST010,3499,Network timeout,1,0
+PAY011,CUST011,10999,Insufficient funds,3,1
+PAY012,CUST012,4999,Expired card,5,0
+PAY013,CUST013,1799,Bank decline,2,1
+PAY014,CUST014,6999,Network timeout,4,0
+PAY015,CUST015,15999,Insufficient funds,6,1
+PAY016,CUST016,2499,Expired card,3,0
+PAY017,CUST017,8999,Network timeout,2,1
+PAY018,CUST018,3999,Bank decline,7,0
+PAY019,CUST019,12999,Insufficient funds,5,1
+PAY020,CUST020,5499,Expired card,4,0
